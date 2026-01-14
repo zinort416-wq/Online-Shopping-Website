@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Online Shopping</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/sony-theme.css">
+</head>
+<body>
+
+<!-- Header will be inserted by header.js -->
+<div id="headerContainer"></div>
+
+<!-- Main Content -->
+<div class="container my-5">
+  <!-- Products Header -->
+  <div class="products-header">
+    <h2>All Products</h2>
+    <p>Browse our complete collection of quality items</p>
+  </div>
+
+  <!-- Product Description -->
+  <div class="product-description" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(6, 182, 212, 0.15) 100%); border: 1px solid rgba(139, 92, 246, 0.3); color: #f0f0f0; padding: 30px; border-radius: 15px; margin-bottom: 30px; backdrop-filter: blur(10px);">
+    <h3 style="margin-bottom: 15px; color: #8b5cf6;">Explore Our Complete Collection</h3>
+    <p style="font-size: 1.1rem; line-height: 1.8;">
+      Discover our extensive selection of quality products across all categories. From electronics and fashion to home & living, food, books, and beauty items, 
+      we have something for everyone. Each product is carefully selected for quality and value. Browse our full catalog or use the sort options to find exactly what you need. 
+      Shop with confidence and enjoy 24/7 customer support.
+    </p>
+  </div>
+
+  <!-- Sort Options -->
+  <div class="sort-container">
+    <label for="sortSelect">Sort By:</label>
+    <select id="sortSelect">
+      <option value="featured">Featured</option>
+      <option value="price-low">Price: Low to High</option>
+      <option value="price-high">Price: High to Low</option>
+      <option value="name-asc">Name: A to Z</option>
+      <option value="name-desc">Name: Z to A</option>
+      <option value="newest">Newest</option>
+    </select>
+    <span style="margin-left: auto; color: var(--text-muted);">
+      Total Products: <strong id="productCount">49</strong>
+    </span>
+  </div>
+      Total Products: <strong id="productCount">49</strong>
+    </div>
+  </div>
+
+  <!-- Filter Container -->
+  <div id="filterContainer"></div>
+
+  <!-- Products Grid -->
+  <div class="products-list" id="productList">
+    <!-- Products load here -->
+  </div>
+</div>
+
+
+<!-- Footer will be inserted by header.js -->
+<div id="footerContainer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/header.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/products.js"></script>
+
+</body>
+</html>
